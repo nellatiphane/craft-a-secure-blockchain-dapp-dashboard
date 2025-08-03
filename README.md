@@ -1,2 +1,19 @@
-# craft-a-secure-blockchain-dapp-dashboard
-A secure blockchain dApp with a dashboard feature.
+# Craft A Secure Blockchain Dapp Dashboard
+
+This repository contains an auto-generated Ruby file for:
+
+- craft a secure blockchain dApp dashboard
+- **Language**: Ruby
+
+## Description
+
+This file serves as a base implementation for the concept: *craft a secure blockchain dApp dashboard*.  
+It can be used for educational, prototyping, or inspiration purposes.
+
+## How to Use
+
+Clone the repo, open `niof_craft_a_secure_.rb` and extend or run it according to your needs.
+
+---
+
+
